@@ -1,0 +1,2 @@
+Copy the epoch-16 best_exp6.pt checkpoint from Experiment_6.zip into this folder.
+Do not use last_exp6.pt (epoch 31) or Experiment 4/5 files.
